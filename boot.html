@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Beginner HTML Portfolio Project">
+    <title>My Portfolio</title>
+</head>
+
+<body>
+
+<header>
+    <h1>Shiva Krishna</h1>
+    <p><strong>Beginner Web Developer</strong></p>
+
+    <nav>
+        <a href="#about">About</a> |
+        <a href="#skills">Skills</a> |
+        <a href="#projects">Projects</a> |
+        <a href="#contact">Contact</a>
+    </nav>
+    <hr>
+</header>
+
+<main>
+
+<section id="about">
+    <h2>About Me</h2>
+    <img src="shiva.jpg" alt="Profile Picture" width="200px">
+    <p>Hello! I am learning <em>HTML</em> and this is my first project.</p>
+</section>
+
+<section id="skills">
+    <h2>Skills</h2>
+    <ul>
+        <li>HTML</li>
+        <li>CSS (Basic)</li>
+        <li>Java (DSA)</li>
+    </ul>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+
+    <table border="1">
+        <caption>My Projects</caption>
+        <thead>
+            <tr>
+                <th>Project</th>
+                <th>Technology</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Portfolio Website</td>
+                <td>HTML</td>
+                <td>Completed</td>
+            </tr>
+        </tbody>
+    </table>
+</section>
+
+<section id="media">
+    <h2>Media</h2>
+
+    <audio controls>
+        <source src="sample.mp3" type="audio/mpeg">
+    </audio>
+
+    <br><br>
+
+    <video width="300" controls>
+        <source src="sample.mp4" type="video/mp4">
+    </video>
+</section>
+
+<section id="location">
+    <h2>My Location</h2>
+    <iframe 
+        src="https://www.google.com/maps"
+        width="300"
+        height="200">
+    </iframe>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+
+    <form>
+        <label>Name:</label><br>
+        <input type="text" required><br><br>
+
+        <label>Email:</label><br>
+        <input type="email" required><br><br>
+
+        <label>Message:</label><br>
+        <textarea rows="4"></textarea><br><br>
+
+        <input type="submit" value="Send">
+    </form>
+</section>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 My Portfolio</p>
+</footer>
+
+</body>
+</html>
